@@ -1,6 +1,6 @@
 ### Hi, I'm Gokhan Dogan 👋
 
-Data engineer and applied ML practitioner with 15+ years of experience building secure, large-scale data platforms in banking, insurance, telecom and media, across Turkey, Ukraine, the UK and the US.
+Data engineer and applied ML practitioner with 15+ years of experience building secure, large-scale data platforms in banking, insurance, telecom and media, across Turkey, Ukraine, Canada, the UK and the US.
 
 **Focus:** AI and machine learning for financial integrity: detecting fraud, misleading reporting and data-quality risk early, with models whose every decision can be explained.
 
