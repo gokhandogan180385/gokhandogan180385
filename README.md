@@ -1,11 +1,13 @@
 ### Hi, I'm Gokhan Dogan 👋
 
-I'm a data engineer and data scientist with 15+ years of experience building data platforms in places where a wrong number has real consequences: banking, insurance, telecom and media, across Turkey, Ukraine, the UK and the US.
+Data engineer and applied ML practitioner with 15+ years of experience building secure, large-scale data platforms in banking, insurance, telecom and media, across Turkey, Ukraine, the UK and the US.
 
-**Current project: [Story vs. Numbers](https://github.com/gokhandogan180385/story-vs-numbers)**, an open-source early-warning system for misleading financial reporting. It screens any SEC-listed company from free EDGAR data. In a back-test, it flagged MiMedx 27 months before the company's restatement. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24768902.svg)](https://doi.org/10.5281/zenodo.24768902)
+**Focus:** AI and machine learning for financial integrity: detecting fraud, misleading reporting and data-quality risk early, with models whose every decision can be explained.
 
-**Work with:** Python · SQL · Snowflake · Databricks · Java · big data pipelines · data mining and NLP on financial filings
+**Current project: [Story vs. Numbers](https://github.com/gokhandogan180385/story-vs-numbers)** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24768902.svg)](https://doi.org/10.5281/zenodo.24768902). An open-source early-warning system that combines forensic-accounting signals with NLP on SEC filings. In a back-test it flagged MiMedx 27 months before its restatement.
 
-**Interested in:** financial data quality, forensic analytics, open data for investor protection
+**Work with:** Python · SQL · Snowflake · Databricks · Spark/big data · machine learning and NLP (scikit-learn, TF-IDF, sentiment models) · data governance and secure data pipelines
+
+**Interested in:** explainable AI · fraud and financial-crime analytics · fintech and RegTech · data security
 
 📫 [LinkedIn](https://www.linkedin.com/in/gkn111/)
